@@ -72,7 +72,6 @@ I believe in **continuous learning**, **community**, and **building with purpose
 I'm always open to networking, mentorship, feedback, and building cool things together!
 
 - 💌 **Email**: `Walexiss2006@gmail.com`
-- 🐙 **GitHub**: [github.com/your-username](https://github.com/20olawale)
 - 🌐 **Portfolio Website**: *coming soon*
 
 ---
